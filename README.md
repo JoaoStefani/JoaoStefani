@@ -1,16 +1,15 @@
-## Hi there 👋
+# João Marcos Stefani
 
-<!--
-**JoaoStefani/JoaoStefani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engenheiro de Computação e desenvolvedor full stack sênior, de Franca-SP. Trabalho principalmente com PHP e Laravel, da modelagem do banco à API e à tela.
 
-Here are some ideas to get you started:
+**Back-end:** PHP, Laravel, APIs REST, C#, Node.js  
+**Front-end:** JavaScript, React, HTML, CSS  
+**Banco de dados:** MySQL, Oracle  
+**Ferramentas:** Docker, Git, PHPUnit, PHPStan, SonarQube
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos atuais
+
+Sou cofundador da JG Tech. O código destes projetos é privado:
+
+- **Agendê:** agente de IA no WhatsApp que agenda, confirma e cobra via Pix. Laravel e React.
+- **Projeto Acesso:** plataforma que orienta cidadãos sobre serviços públicos. Laravel e React.
