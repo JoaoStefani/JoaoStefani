@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 470" role="img" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<title>Ilustração do Projeto Acesso: busca de orientação sobre serviços públicos</title>
+<rect x="0" y="0" width="590" height="470" rx="18" fill="#111a2b"/>
+<text x="36" y="58" font-size="30" fill="#f4efe6" font-weight="700">Projeto Acesso</text>
+<text x="36" y="90" font-size="18" fill="#b7c3d6" font-weight="400">Plataforma que orienta cidadãos</text>
+<text x="36" y="115" font-size="18" fill="#b7c3d6" font-weight="400">sobre serviços públicos</text>
+<text x="36" y="170" font-size="20" fill="#ff7a59" font-weight="700">Do que você precisa?</text>
+<rect x="36" y="190" width="518" height="58" rx="14" fill="#f4efe6"/><text x="56" y="216" font-size="17" fill="#111a2b" font-weight="600">Encontrar um serviço</text><text x="56" y="236" font-size="14" fill="#4a5a73" font-weight="400">Busca com linguagem simples</text><path d="M522 211l8 8l-8 8" fill="none" stroke="#d95c3d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="258" width="518" height="58" rx="14" fill="#24344f"/><text x="56" y="284" font-size="17" fill="#f4efe6" font-weight="600">Entender meus direitos</text><text x="56" y="304" font-size="14" fill="#b7c3d6" font-weight="400">Explicação clara, sem juridiquês</text><path d="M522 279l8 8l-8 8" fill="none" stroke="#93a4bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="326" width="518" height="58" rx="14" fill="#24344f"/><text x="56" y="352" font-size="17" fill="#f4efe6" font-weight="600">Acessar um benefício</text><text x="56" y="372" font-size="14" fill="#b7c3d6" font-weight="400">O caminho para fazer o pedido</text><path d="M522 347l8 8l-8 8" fill="none" stroke="#93a4bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="394" width="518" height="58" rx="14" fill="#24344f"/><text x="56" y="420" font-size="17" fill="#f4efe6" font-weight="600">Conferir a informação</text><text x="56" y="440" font-size="14" fill="#b7c3d6" font-weight="400">Conteúdo com fonte oficial</text><path d="M522 415l8 8l-8 8" fill="none" stroke="#93a4bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
