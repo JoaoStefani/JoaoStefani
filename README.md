@@ -2,7 +2,7 @@
 
 Sou engenheiro de computação, de Franca-SP, com mais de 10 anos de desenvolvimento web. Já fiz ERPs, plataformas corporativas, APIs e integrações. Hoje também sou cofundador da [JG Tech](https://jgtech.pages.dev), onde crio sistemas web e automações com IA.
 
-[![Site](https://img.shields.io/badge/Site-d95c3d?style=for-the-badge)](https://jgtech.pages.dev) [![Instagram](https://img.shields.io/badge/Instagram-d95c3d?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jgsolucoestecnologia)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-d95c3d?style=for-the-badge)](https://www.linkedin.com/in/jo%C3%A3o-marcos-stefani-168169107) [![Site](https://img.shields.io/badge/Site-d95c3d?style=for-the-badge)](https://jgtech.pages.dev) [![Instagram](https://img.shields.io/badge/Instagram-d95c3d?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jgsolucoestecnologia)
 
 ## Projetos em destaque
 
