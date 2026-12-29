@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<title>João Marcos Stefani, desenvolvedor full stack sênior</title>
+<rect x="0" y="0" width="1200" height="340" rx="18" fill="#111a2b"/>
+<text x="60" y="104" font-size="22" fill="#ff7a59" font-weight="600">Olá, eu sou</text>
+<text x="57" y="172" font-size="58" fill="#f4efe6" font-weight="700">João Marcos Stefani</text>
+<text x="60" y="222" font-size="24" fill="#b7c3d6" font-weight="400">Desenvolvedor full stack sênior em PHP e Laravel,</text>
+<text x="60" y="254" font-size="24" fill="#b7c3d6" font-weight="400">do banco de dados à API e à tela</text>
+<path d="M740 240L880 296V316L740 260Z" fill="#24395a"/>
+<path d="M1020 240L880 296V316L1020 260Z" fill="#2d476c"/>
+<path d="M880 184L1020 240L880 296L740 240Z" fill="#3d5a80"/>
+<text x="1042" y="245" font-size="22" fill="#f4efe6" font-weight="700">Banco</text>
+<text x="1042" y="269" font-size="16" fill="#93a4bd" font-weight="400">MySQL, Oracle</text>
+<path d="M740 165L880 221V241L740 185Z" fill="#b9472c"/>
+<path d="M1020 165L880 221V241L1020 185Z" fill="#d95c3d"/>
+<path d="M880 109L1020 165L880 221L740 165Z" fill="#ff7a59"/>
+<text x="1042" y="170" font-size="22" fill="#f4efe6" font-weight="700">API</text>
+<text x="1042" y="194" font-size="16" fill="#93a4bd" font-weight="400">PHP, Laravel</text>
+<path d="M740 90L880 146V166L740 110Z" fill="#b5ad9e"/>
+<path d="M1020 90L880 146V166L1020 110Z" fill="#d3cbbc"/>
+<path d="M880 34L1020 90L880 146L740 90Z" fill="#f4efe6"/>
+<text x="1042" y="95" font-size="22" fill="#f4efe6" font-weight="700">Tela</text>
+<text x="1042" y="119" font-size="16" fill="#93a4bd" font-weight="400">React</text>
+</svg>
