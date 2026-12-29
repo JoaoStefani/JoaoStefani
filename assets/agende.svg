@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 470" role="img" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<title>Ilustração do Agendê: conversa de agendamento no WhatsApp</title>
+<rect x="0" y="0" width="590" height="470" rx="18" fill="#111a2b"/>
+<text x="36" y="58" font-size="30" fill="#f4efe6" font-weight="700">Agendê</text>
+<text x="36" y="90" font-size="18" fill="#b7c3d6" font-weight="400">Agente de IA no WhatsApp que agenda,</text>
+<text x="36" y="115" font-size="18" fill="#b7c3d6" font-weight="400">confirma e cobra via Pix</text>
+<rect x="336" y="145" width="218" height="44" rx="14" fill="#ff7a59"/><text x="354" y="173" font-size="17" fill="#111a2b" font-weight="600">Tem horário na sexta?</text>
+<rect x="36" y="203" width="330" height="44" rx="14" fill="#24344f"/><text x="54" y="231" font-size="17" fill="#f4efe6" font-weight="400">Tenho às 14h e às 16h. Qual prefere?</text>
+<rect x="488" y="261" width="66" height="44" rx="14" fill="#ff7a59"/><text x="506" y="289" font-size="17" fill="#111a2b" font-weight="600">14h</text>
+<rect x="36" y="319" width="284" height="44" rx="14" fill="#24344f"/><text x="54" y="347" font-size="17" fill="#f4efe6" font-weight="400">Agendado: sexta-feira, às 14h</text>
+<rect x="36" y="377" width="284" height="60" rx="14" fill="#f4efe6"/>
+<text x="54" y="403" font-size="17" fill="#111a2b" font-weight="700">Pagamento via Pix</text>
+<text x="54" y="425" font-size="15" fill="#4a5a73" font-weight="400">Copie o código para pagar</text>
+</svg>
